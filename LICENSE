@@ -1,0 +1,55 @@
+DNDC Model — Academic Use License
+
+Copyright (c) 2026 Feng Zhang
+All rights reserved.
+
+PERMITTED USE
+=============
+
+Permission is granted, free of charge, to any individual or organization to
+use, copy, and redistribute this software and accompanying data files (the
+"Software") in unmodified binary form, for the following purposes only:
+
+  (a) academic research and teaching;
+  (b) non-commercial scientific evaluation;
+  (c) personal study and experimentation.
+
+Redistribution of the unmodified binary archive, in whole, is permitted
+provided that this license file and the accompanying NOTICE file are included
+without modification.
+
+CONDITIONS
+==========
+
+1. Citation. Any publication, report, or public presentation that uses
+   results obtained with the Software must cite the publication(s) listed in
+   the README "Citation" section.
+
+2. No reverse engineering. You may not decompile, disassemble, or otherwise
+   attempt to derive the source code of the Software, except to the extent
+   such activity is expressly permitted by applicable law notwithstanding
+   this limitation.
+
+3. No commercial use. Use of the Software, in whole or in part, in any
+   commercial product, commercial service, paid consulting work, or
+   for-profit activity is prohibited without a separate written commercial
+   license. Contact zhangfeng#lzu.edu.cn (replace # with @) to obtain one.
+
+4. Bundled third-party components. The Software incorporates third-party
+   open-source libraries, each governed by its own license. See the NOTICE
+   file. Nothing in this license restricts your rights under those licenses
+   with respect to the corresponding components.
+
+DISCLAIMER OF WARRANTY
+======================
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, AND NONINFRINGEMENT. THE COPYRIGHT
+HOLDERS SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Scientific outputs from the Software are estimates produced by a model and
+must be interpreted accordingly. The authors make no warranty as to the
+accuracy of any specific simulation result.

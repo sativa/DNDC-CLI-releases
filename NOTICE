@@ -1,0 +1,167 @@
+DNDC Model — Third-Party Notices
+=================================
+
+This binary distribution incorporates third-party open-source software.
+The list below identifies each component, its license, and where to obtain
+the corresponding source code. The full license text of every component is
+included in the dist-info / *.libs subdirectories of the distribution.
+
+Nothing in the DNDC binary license modifies, restricts, or weakens your
+rights under any of the third-party licenses listed below.
+
+--------------------------------------------------------------------------
+PYTHON RUNTIME
+--------------------------------------------------------------------------
+
+Component:  CPython (Python interpreter and standard library)
+License:    Python Software Foundation License (PSF-2.0)
+Source:     https://www.python.org/downloads/
+
+--------------------------------------------------------------------------
+PYTHON LIBRARIES (BSD / MIT / Apache-2.0 — permissive)
+--------------------------------------------------------------------------
+
+The following Python libraries are bundled. All are distributed under
+permissive open-source licenses (BSD, MIT, Apache-2.0, or PSF). The full
+license text of each is included in its corresponding *.dist-info directory
+inside the distribution.
+
+  affine             (BSD-3-Clause)            Sean C. Gillies
+  attrs              (MIT)                     Hynek Schlawack
+  cached_property    (BSD-3-Clause)            Daniel Greenfeld
+  certifi            (MPL-2.0)                 Mozilla Foundation
+  cftime             (MIT)                     Jeff Whitaker
+  charset_normalizer (MIT)                     Ahmed TAHRI
+  click              (BSD-3-Clause)            Pallets
+  cloudpickle        (BSD-3-Clause)            cloudpipe contributors
+  contourpy          (BSD-3-Clause)            Ian Thomas
+  dask               (BSD-3-Clause)            Anaconda, Inc. and contributors
+  dill               (BSD-3-Clause)            The Uncertainty Quantification Foundation
+  distro             (Apache-2.0)              Nir Cohen
+  et_xmlfile         (MIT)                     See Lawrence
+  fsspec             (BSD-3-Clause)            Anaconda, Inc.
+  geojson            (BSD-3-Clause)            Sean Gillies and contributors
+  GDAL (Python)      (MIT/X11)                 Frank Warmerdam et al.
+  h5netcdf           (BSD-3-Clause)            h5netcdf developers
+  h5py               (BSD-3-Clause)            Andrew Collette and contributors
+  idna               (BSD-3-Clause)            Kim Davies
+  importlib_metadata (Apache-2.0)              Jason R. Coombs
+  kiwisolver         (BSD-3-Clause)            Nucleic Development Team
+  multiprocess       (BSD-3-Clause)            The Uncertainty Quantification Foundation
+  netcdf4            (MIT)                     Jeff Whitaker
+  numba              (BSD-2-Clause)            Anaconda, Inc.
+  numpy              (BSD-3-Clause)            NumPy Developers
+  openpyxl           (MIT)                     See Lawrence et al.
+  packaging          (Apache-2.0 OR BSD-2)     PyPA
+  pandas             (BSD-3-Clause)            AQR Capital Management, Lambda Foundry, PyData Development Team
+  pathos             (BSD-3-Clause)            The Uncertainty Quantification Foundation
+  ppft               (BSD-3-Clause)            The Uncertainty Quantification Foundation
+  prettytable        (BSD-3-Clause)            Luke Maurits
+  pyarrow            (Apache-2.0)              The Apache Software Foundation
+  pyparsing          (MIT)                     Paul T. McGuire
+  pyproj             (MIT)                     Jeff Whitaker
+  pyshp              (MIT)                     Joel Lawhead
+  python-dateutil    (Apache-2.0 / BSD-3 dual) Gustavo Niemeyer
+  pytz               (MIT)                     Stuart Bishop
+  pyyaml             (MIT)                     Kirill Simonov
+  rasterio           (BSD-3-Clause)            Mapbox / Sean Gillies
+  requests           (Apache-2.0)              Kenneth Reitz et al.
+  rioxarray          (Apache-2.0)              corteva
+  SALib              (MIT)                     Jon Herman, Will Usher and contributors
+  scipy              (BSD-3-Clause)            SciPy Developers
+  simpledbf          (BSD-2-Clause)            Ryan Lewis
+  six                (MIT)                     Benjamin Peterson
+  spotpy             (MIT)                     Tobias Houska
+  sqlitedict         (Apache-2.0)              Radim Rehurek
+  toolz              (BSD-3-Clause)            Matthew Rocklin
+  tqdm               (MPL-2.0 AND MIT)         tqdm developers
+  typing_extensions  (PSF-2.0)                 Python Software Foundation
+  urllib3            (MIT)                     Andrey Petrov
+  wcwidth            (MIT)                     Jeff Quast
+  xarray             (Apache-2.0)              xarray Developers
+  xlrd               (BSD-3-Clause)            Chris Withers et al.
+  zipp               (MIT)                     Jason R. Coombs
+
+Mozilla CA Certificate List (bundled inside certifi/cacert.pem):
+  Source:  https://hg.mozilla.org/mozilla-central/raw-file/tip/security/nss/lib/ckfw/builtins/certdata.txt
+  License: MPL-2.0
+
+--------------------------------------------------------------------------
+NATIVE LIBRARIES (BSD / MIT / Apache-2.0 — permissive)
+--------------------------------------------------------------------------
+
+The following native shared libraries (*.so / *.dylib / *.dll) are bundled
+inside numpy.libs/, scipy.libs/, rasterio.libs/, pyproj.libs/, h5py.libs/,
+etc.
+
+  GDAL                       (MIT/X11)                  https://gdal.org/
+  PROJ                       (MIT)                      https://proj.org/
+  HDF5                       (BSD-style HDF Group)      https://www.hdfgroup.org/
+  NetCDF-C                   (BSD-3 / UCAR)             https://www.unidata.ucar.edu/software/netcdf/
+  OpenBLAS                   (BSD-3-Clause)             https://www.openblas.net/
+  libcurl                    (curl, MIT-derivative)     https://curl.se/
+  OpenSSL (libssl,libcrypto) (Apache-2.0)               https://www.openssl.org/
+  libtiff                    (libtiff, BSD-like)        http://www.libtiff.org/
+  libpng                     (libpng, BSD-like)         http://www.libpng.org/
+  libjpeg / libjpeg-turbo    (IJG / BSD-3)              https://libjpeg-turbo.org/
+  libwebp                    (BSD-3-Clause)             https://chromium.googlesource.com/webm/libwebp
+  libgif (giflib)            (MIT)                      https://giflib.sourceforge.net/
+  libnghttp2                 (MIT)                      https://nghttp2.org/
+  libsqlite3                 (Public Domain)            https://www.sqlite.org/
+  liblzma (xz)               (Public Domain / 0BSD)     https://tukaani.org/xz/
+  libzstd                    (BSD-3 / GPL-2 dual)       https://facebook.github.io/zstd/
+  libdeflate                 (MIT)                      https://github.com/ebiggers/libdeflate
+  libblosc                   (BSD-3-Clause)             https://www.blosc.org/
+  libaec                     (BSD-2-Clause)             https://gitlab.dkrz.de/k202009/libaec
+  libsz                      (BSD-2, libaec szip-compatible API — NOT original Szip)
+  libjson-c                  (MIT)                      https://github.com/json-c/json-c
+  libLerc                    (Apache-2.0)               https://github.com/Esri/lerc
+  libpcre2                   (BSD-3-Clause)             https://www.pcre.org/
+  libopenjp2                 (BSD-2-Clause)             https://www.openjpeg.org/
+  libsharpyuv                (BSD-3-Clause, part of libwebp)
+  Mozilla NSS CA bundle      (MPL-2.0 — see certifi above)
+
+--------------------------------------------------------------------------
+NATIVE LIBRARIES — LGPL / GPL-with-EXCEPTION (special handling)
+--------------------------------------------------------------------------
+
+Component:  GEOS (Geometry Engine — Open Source)
+Files:      rasterio.libs/libgeos*.so, rasterio.libs/libgeos_c*.so
+License:    GNU Lesser General Public License, version 2.1 (LGPL-2.1-or-later)
+Source:     https://libgeos.org/  (source code is publicly available there)
+Notice:     This distribution dynamically links GEOS as a separate shared
+            library file. In accordance with LGPL Section 6, you have the
+            right to modify GEOS for your own use and to recompile and
+            replace the bundled libgeos*.so / libgeos_c*.so with your
+            modified version. The full LGPL-2.1 license text is available
+            at https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
+
+Component:  libgfortran, libquadmath
+Files:      numpy.libs/libgfortran*.so, scipy.libs/libgfortran*.so,
+            numpy.libs/libquadmath*.so, scipy.libs/libquadmath*.so
+License:    GPL-3.0 with the GCC Runtime Library Exception, version 3.1
+Source:     https://gcc.gnu.org/git/?p=gcc.git;a=tree;f=libgfortran
+Notice:     These libraries are part of the GCC runtime. Their license
+            includes the GCC Runtime Library Exception (RLE), which
+            explicitly grants the right to distribute compiled programs
+            that link against these runtime libraries under any license,
+            including proprietary licenses. The full GCC RLE text is
+            available at https://www.gnu.org/licenses/gcc-exception-3.1.html
+
+--------------------------------------------------------------------------
+HOW TO OBTAIN THIRD-PARTY SOURCE
+--------------------------------------------------------------------------
+
+For all third-party components listed above, the corresponding source
+code is publicly available at the upstream URL given. The maintainers of
+this DNDC release do not modify any third-party component; the bundled
+binaries are byte-identical to the upstream PyPI/conda-forge releases
+they were installed from.
+
+If you require an offline copy of any third-party source, contact
+zhangfeng#lzu.edu.cn (replace # with @).
+
+--------------------------------------------------------------------------
+This NOTICE file may be redistributed verbatim with the binary
+distribution. It is informational and does not grant or modify any
+license rights.
